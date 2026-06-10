@@ -27,4 +27,4 @@ Dashboard interactivo para monitorear inventario, entradas, salidas y entregas.
 
 ## Vista previa
 
-![Dashboard](dashboard_logistico.PNG)
+![Dashboard](dasboard_logistico.PNG)
